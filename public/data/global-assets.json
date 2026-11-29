@@ -5,7 +5,7 @@
     "indicatorName": "Global Asset Values",
     "description": "Total value of major global assets including cryptocurrencies, commodities, currencies, and markets",
     "units": "USD",
-    "fetchedAt": "2026-11-22T05:50:50.973Z",
+    "fetchedAt": "2026-11-29T06:28:07.602Z",
     "totalAssets": 60
   },
   "data": [
@@ -81,352 +81,352 @@
     },
     {
       "name": "Bitcoin",
-      "value": 1182195224684,
+      "value": 1196725593232,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Bitcoin (BTC)",
       "source": "CoinGecko"
     },
     {
       "name": "Ethereum",
-      "value": 201598889982,
+      "value": 201883020467,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Ethereum (ETH)",
       "source": "CoinGecko"
     },
     {
       "name": "Tether",
-      "value": 174556923614,
+      "value": 173588673543,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Tether (USDT)",
       "source": "CoinGecko"
     },
     {
       "name": "BNB",
-      "value": 70567264648,
+      "value": 72561216066,
       "category": "cryptocurrency",
       "description": "Total market capitalization of BNB (BNB)",
       "source": "CoinGecko"
     },
     {
       "name": "USDC",
-      "value": 68389741190,
+      "value": 69565414026,
       "category": "cryptocurrency",
       "description": "Total market capitalization of USDC (USDC)",
       "source": "CoinGecko"
     },
     {
       "name": "XRP",
-      "value": 57965029947,
+      "value": 59329431914,
       "category": "cryptocurrency",
       "description": "Total market capitalization of XRP (XRP)",
       "source": "CoinGecko"
     },
     {
       "name": "Solana",
-      "value": 40705818080,
+      "value": 41963389797,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Solana (SOL)",
       "source": "CoinGecko"
     },
     {
       "name": "Figure Heloc",
-      "value": 28972467054,
+      "value": 29173619173,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Figure Heloc (FIGR_HELOC)",
       "source": "CoinGecko"
     },
     {
       "name": "TRON",
-      "value": 28873962467,
+      "value": 28582947686,
       "category": "cryptocurrency",
       "description": "Total market capitalization of TRON (TRX)",
       "source": "CoinGecko"
     },
     {
       "name": "Hyperliquid",
-      "value": 14183790493,
+      "value": 15011668899,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Hyperliquid (HYPE)",
       "source": "CoinGecko"
     },
     {
       "name": "Zcash",
-      "value": 13092694439,
+      "value": 12404779206,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Zcash (ZEC)",
       "source": "CoinGecko"
     },
     {
-      "name": "Monero",
-      "value": 9042986005,
-      "category": "cryptocurrency",
-      "description": "Total market capitalization of Monero (XMR)",
-      "source": "CoinGecko"
-    },
-    {
       "name": "Dogecoin",
-      "value": 8443023774,
+      "value": 8871713945,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Dogecoin (DOGE)",
       "source": "CoinGecko"
     },
     {
       "name": "LEO Token",
-      "value": 8404754017,
+      "value": 8427786523,
       "category": "cryptocurrency",
       "description": "Total market capitalization of LEO Token (LEO)",
       "source": "CoinGecko"
     },
     {
+      "name": "Monero",
+      "value": 7993622887,
+      "category": "cryptocurrency",
+      "description": "Total market capitalization of Monero (XMR)",
+      "source": "CoinGecko"
+    },
+    {
       "name": "WhiteBIT Coin",
-      "value": 6697355564,
+      "value": 7100373902,
       "category": "cryptocurrency",
       "description": "Total market capitalization of WhiteBIT Coin (WBT)",
       "source": "CoinGecko"
     },
     {
       "name": "Chainlink",
-      "value": 6517827038,
+      "value": 7082304182,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Chainlink (LINK)",
       "source": "CoinGecko"
     },
     {
       "name": "USDS",
-      "value": 6348779268,
+      "value": 6263696017,
       "category": "cryptocurrency",
       "description": "Total market capitalization of USDS (USDS)",
       "source": "CoinGecko"
     },
     {
       "name": "Cardano",
-      "value": 5308178125,
+      "value": 5420358098,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Cardano (ADA)",
       "source": "CoinGecko"
     },
     {
       "name": "Ethena USDe",
-      "value": 4853670427,
+      "value": 4913241100,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Ethena USDe (USDE)",
       "source": "CoinGecko"
     },
     {
       "name": "Stellar",
-      "value": 4488624490,
+      "value": 4349265314,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Stellar (XLM)",
       "source": "CoinGecko"
     },
     {
       "name": "Dai",
-      "value": 4367148911,
+      "value": 4331968131,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Dai (DAI)",
       "source": "CoinGecko"
     },
     {
       "name": "Bitcoin Cash",
-      "value": 3909972131,
+      "value": 4226965644,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Bitcoin Cash (BCH)",
       "source": "CoinGecko"
     },
     {
       "name": "NEAR Protocol",
-      "value": 3749212058,
+      "value": 3862501366,
       "category": "cryptocurrency",
       "description": "Total market capitalization of NEAR Protocol (NEAR)",
       "source": "CoinGecko"
     },
     {
       "name": "Litecoin",
-      "value": 3038713976,
+      "value": 3405499302,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Litecoin (LTC)",
       "source": "CoinGecko"
     },
     {
+      "name": "Tether Gold",
+      "value": 2952472297,
+      "category": "cryptocurrency",
+      "description": "Total market capitalization of Tether Gold (XAUT)",
+      "source": "CoinGecko"
+    },
+    {
       "name": "Canton",
-      "value": 2940888701,
+      "value": 2903726523,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Canton (CC)",
       "source": "CoinGecko"
     },
     {
       "name": "Avalanche",
-      "value": 2894990150,
+      "value": 2880715766,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Avalanche (AVAX)",
       "source": "CoinGecko"
     },
     {
-      "name": "Ripple USD",
-      "value": 2873872728,
-      "category": "cryptocurrency",
-      "description": "Total market capitalization of Ripple USD (RLUSD)",
-      "source": "CoinGecko"
-    },
-    {
-      "name": "USD1",
-      "value": 2855837273,
-      "category": "cryptocurrency",
-      "description": "Total market capitalization of USD1 (USD1)",
-      "source": "CoinGecko"
-    },
-    {
-      "name": "Tether Gold",
-      "value": 2851353767,
-      "category": "cryptocurrency",
-      "description": "Total market capitalization of Tether Gold (XAUT)",
-      "source": "CoinGecko"
-    },
-    {
       "name": "Uniswap",
-      "value": 2781373559,
+      "value": 2839814593,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Uniswap (UNI)",
       "source": "CoinGecko"
     },
     {
+      "name": "Ripple USD",
+      "value": 2811939765,
+      "category": "cryptocurrency",
+      "description": "Total market capitalization of Ripple USD (RLUSD)",
+      "source": "CoinGecko"
+    },
+    {
       "name": "Gram (prev. Toncoin)",
-      "value": 2698986340,
+      "value": 2757970175,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Gram (prev. Toncoin) (GRAM)",
       "source": "CoinGecko"
     },
     {
       "name": "Sui",
-      "value": 2628964456,
+      "value": 2703125873,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Sui (SUI)",
       "source": "CoinGecko"
     },
     {
       "name": "Global Dollar",
-      "value": 2600565195,
+      "value": 2569069215,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Global Dollar (USDG)",
       "source": "CoinGecko"
     },
     {
+      "name": "USD1",
+      "value": 2566539885,
+      "category": "cryptocurrency",
+      "description": "Total market capitalization of USD1 (USD1)",
+      "source": "CoinGecko"
+    },
+    {
       "name": "Ondo US Dollar Yield",
-      "value": 2378045235,
+      "value": 2375676817,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Ondo US Dollar Yield (USDY)",
       "source": "CoinGecko"
     },
     {
-      "name": "Rain",
-      "value": 2372843409,
-      "category": "cryptocurrency",
-      "description": "Total market capitalization of Rain (RAIN)",
-      "source": "CoinGecko"
-    },
-    {
-      "name": "PayPal USD",
-      "value": 2324496791,
-      "category": "cryptocurrency",
-      "description": "Total market capitalization of PayPal USD (PYUSD)",
-      "source": "CoinGecko"
-    },
-    {
       "name": "Hedera",
-      "value": 2235064988,
+      "value": 2296935461,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Hedera (HBAR)",
       "source": "CoinGecko"
     },
     {
-      "name": "Bittensor",
-      "value": 2146701879,
+      "name": "PayPal USD",
+      "value": 2287174124,
       "category": "cryptocurrency",
-      "description": "Total market capitalization of Bittensor (TAO)",
-      "source": "CoinGecko"
-    },
-    {
-      "name": "Shiba Inu",
-      "value": 2102670975,
-      "category": "cryptocurrency",
-      "description": "Total market capitalization of Shiba Inu (SHIB)",
-      "source": "CoinGecko"
-    },
-    {
-      "name": "Cronos",
-      "value": 2092272984,
-      "category": "cryptocurrency",
-      "description": "Total market capitalization of Cronos (CRO)",
-      "source": "CoinGecko"
-    },
-    {
-      "name": "Spiko Amundi Overnight Swap Fund (EUR)",
-      "value": 2051662387,
-      "category": "cryptocurrency",
-      "description": "Total market capitalization of Spiko Amundi Overnight Swap Fund (EUR) (EURSAFO)",
+      "description": "Total market capitalization of PayPal USD (PYUSD)",
       "source": "CoinGecko"
     },
     {
       "name": "Circle USYC",
-      "value": 2016987416,
+      "value": 2168491457,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Circle USYC (USYC)",
       "source": "CoinGecko"
     },
     {
+      "name": "Bittensor",
+      "value": 2120848990,
+      "category": "cryptocurrency",
+      "description": "Total market capitalization of Bittensor (TAO)",
+      "source": "CoinGecko"
+    },
+    {
+      "name": "Spiko Amundi Overnight Swap Fund (EUR)",
+      "value": 2109475660,
+      "category": "cryptocurrency",
+      "description": "Total market capitalization of Spiko Amundi Overnight Swap Fund (EUR) (EURSAFO)",
+      "source": "CoinGecko"
+    },
+    {
+      "name": "Shiba Inu",
+      "value": 2094600451,
+      "category": "cryptocurrency",
+      "description": "Total market capitalization of Shiba Inu (SHIB)",
+      "source": "CoinGecko"
+    },
+    {
       "name": "Quant",
-      "value": 2008547782,
+      "value": 2042675239,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Quant (QNT)",
       "source": "CoinGecko"
     },
     {
+      "name": "Cronos",
+      "value": 2032317285,
+      "category": "cryptocurrency",
+      "description": "Total market capitalization of Cronos (CRO)",
+      "source": "CoinGecko"
+    },
+    {
+      "name": "Bitway",
+      "value": 1884361339,
+      "category": "cryptocurrency",
+      "description": "Total market capitalization of Bitway (BTW)",
+      "source": "CoinGecko"
+    },
+    {
+      "name": "OKB",
+      "value": 1748055410,
+      "category": "cryptocurrency",
+      "description": "Total market capitalization of OKB (OKB)",
+      "source": "CoinGecko"
+    },
+    {
       "name": "MemeCore",
-      "value": 1730447693,
+      "value": 1747038180,
       "category": "cryptocurrency",
       "description": "Total market capitalization of MemeCore (M)",
       "source": "CoinGecko"
     },
     {
       "name": "Falcon USD",
-      "value": 1710907939,
+      "value": 1712132131,
       "category": "cryptocurrency",
       "description": "Total market capitalization of Falcon USD (USDF)",
       "source": "CoinGecko"
     },
     {
-      "name": "OKB",
-      "value": 1645488487,
-      "category": "cryptocurrency",
-      "description": "Total market capitalization of OKB (OKB)",
-      "source": "CoinGecko"
-    },
-    {
-      "name": "United Stables",
-      "value": 1641078956,
-      "category": "cryptocurrency",
-      "description": "Total market capitalization of United Stables (U)",
-      "source": "CoinGecko"
-    },
-    {
       "name": "PAX Gold",
-      "value": 1577115716,
+      "value": 1632461172,
       "category": "cryptocurrency",
       "description": "Total market capitalization of PAX Gold (PAXG)",
       "source": "CoinGecko"
     },
     {
+      "name": "United Stables",
+      "value": 1605573055,
+      "category": "cryptocurrency",
+      "description": "Total market capitalization of United Stables (U)",
+      "source": "CoinGecko"
+    },
+    {
       "name": "BlackRock USD Institutional Digital Liquidity Fund",
-      "value": 1553476586,
+      "value": 1547461043,
       "category": "cryptocurrency",
       "description": "Total market capitalization of BlackRock USD Institutional Digital Liquidity Fund (BUIDL)",
       "source": "CoinGecko"
     },
     {
-      "name": "Aave",
-      "value": 1471422003,
+      "name": "USDD",
+      "value": 1486755419,
       "category": "cryptocurrency",
-      "description": "Total market capitalization of Aave (AAVE)",
+      "description": "Total market capitalization of USDD (USDD)",
       "source": "CoinGecko"
     }
   ]
